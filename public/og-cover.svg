@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#050811" />
+  <rect x="40" y="40" width="1120" height="550" rx="24" fill="#0B1120" stroke="#1E293B" stroke-width="2" />
+  <circle cx="1050" cy="140" r="220" fill="#3B82F6" fill-opacity="0.12" />
+  <circle cx="200" cy="520" r="180" fill="#8B5CF6" fill-opacity="0.12" />
+  <text x="96" y="150" fill="#60A5FA" font-family="monospace" font-size="22" font-weight="600" letter-spacing="4">GEN AI FULL STACK JAVA DEVELOPER</text>
+  <text x="96" y="245" fill="#F8FAFC" font-family="sans-serif" font-size="56" font-weight="700">Building Intelligent Applications</text>
+  <text x="96" y="315" fill="#F8FAFC" font-family="sans-serif" font-size="56" font-weight="700">with Java, Generative AI &amp; Web</text>
+  <text x="96" y="395" fill="#94A3B8" font-family="sans-serif" font-size="26">Spring Boot · Spring AI · LangChain4j · Gemini · Claude · Angular · React</text>
+  <rect x="96" y="455" width="240" height="52" rx="12" fill="#2563EB" />
+  <text x="216" y="489" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="20" font-weight="600">Mahesh Portfolio</text>
+</svg>
