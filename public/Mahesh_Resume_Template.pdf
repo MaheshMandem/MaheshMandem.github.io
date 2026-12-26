@@ -9,29 +9,36 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 1043 >>
+<< /Length 1516 >>
 stream
 BT
-/F1 11 Tf
-50 750 Td
-15 TL
-(MAHESH [YOUR LAST NAME] - GENAI FULL STACK JAVA DEVELOPER) Tj T*
-(Location: [City, Country] | Email: mahesh.dev@example.com) Tj T*
-(GitHub: https://github.com/your-github-username) Tj T*
-(LinkedIn: https://www.linkedin.com/in/your-linkedin-profile) Tj T*
+/F1 10.5 Tf
+48 755 Td
+14 TL
+(MAHESH MANDEM - GENAI FULL STACK JAVA DEVELOPER) Tj T*
+(Location: Chennai, Tamil Nadu, India | Email: maheshmandem0@gmail.com) Tj T*
+(Portfolio: https://maheshmandem.github.io/) Tj T*
+(GitHub: https://github.com/MaheshMandem) Tj T*
+(LinkedIn: https://www.linkedin.com/in/mahesh-mandem/) Tj T*
 () Tj T*
 (SUMMARY) Tj T*
-(Full-Stack Java Developer focused on Spring Boot microservices, Angular/React UIs,) Tj T*
-(and practical Generative AI integrations \(Gemini, Claude, Spring AI, LangChain4j, RAG\).) Tj T*
+(Java Backend & Full Stack Engineer with 4+ years at Intellect Design Arena \(iGTB\)) Tj T*
+(building corporate transaction banking platforms across UAE, KSA, Egypt & India,) Tj T*
+(plus FinOpsX \(Spring Boot 3, Kafka, Redis, PostgreSQL\) & GenAI architecture labs.) Tj T*
 () Tj T*
-(TECHNICAL STACK) Tj T*
-(Backend: Java, Spring Boot, Spring MVC, Spring Security, Spring Data JPA, Hibernate, Maven) Tj T*
-(Frontend: Angular, React, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS) Tj T*
-(GenAI: Google Gemini API, Anthropic Claude API, Spring AI, LangChain4j, RAG, MCP) Tj T*
-(Databases & Cloud: PostgreSQL, MySQL, MongoDB, Redis, pgvector/Chroma, Docker, AWS) Tj T*
+(EXPERIENCE - INTELLECT DESIGN ARENA LTD \(iGTB\)) Tj T*
+(- Consultant \(Dec 2025 - Present | Chennai / Dubai\): KSA Phase 1/2, RBI validation,) Tj T*
+(  EGY Gov Payments, AANI QR, SADAD, bulk payments, SAS FMS, Cloudflare, Angular UIs.) Tj T*
+(- Associate Consultant \(Oct 2023 - Dec 2025 | Chennai\): ENBD corporate banking) Tj T*
+(  across Java, Spring Boot, Oracle, PostgreSQL, Servlet, Angular & REST APIs.) Tj T*
+(- Project Engineer \(Sep 2022 - Oct 2023\) & Internship Trainee \(Feb 2022 - Aug 2022\).) Tj T*
 () Tj T*
-(EXPERIENCE & EDUCATION \(TEMPLATE PLACEHOLDER\)) Tj T*
-(Replace public/Mahesh_Resume_Template.pdf with your verified resume PDF.) Tj T*
+(FEATURED OPEN-SOURCE PROJECT) Tj T*
+(- FinOpsX \(github.com/MaheshMandem/Finopsx\): Java 17, Spring Boot 3, Kafka, Redis,) Tj T*
+(  PostgreSQL, Spring Security, Idempotency-Key, state machine, 18 JUnit/MockMvc CI tests.) Tj T*
+() Tj T*
+(CERTIFICATIONS) Tj T*
+(- DSA - Java Programming \(MAANG Careers, 2024\) | Infosys Certified Software Programmer) Tj T*
 ET
 endstream
 endobj
@@ -45,9 +52,9 @@ xref
 0000000058 00000 n 
 0000000115 00000 n 
 0000000241 00000 n 
-0000001336 00000 n 
+0000001809 00000 n 
 trailer
 << /Size 6 /Root 1 0 R >>
 startxref
-1406
+1879
 %%EOF

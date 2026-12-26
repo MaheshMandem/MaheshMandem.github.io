@@ -219,6 +219,38 @@ const diagramRegistry: Record<DiagramId, DiagramBlueprint> = {
       { fromX: 558, fromY: 114, toX: 594, toY: 134 },
     ],
   },
+  'project-finopsx': {
+    caption: 'FinOpsX — Idempotent Spring Boot 3 & Kafka Payment Flow',
+    nodes: [
+      { id: 'client', x: 24, y: 92, w: 142, h: 84, title: 'Payment Client', subtitle: 'Idempotency-Key', tone: 'blue' },
+      { id: 'sec', x: 204, y: 92, w: 158, h: 84, title: 'Spring Security API', subtitle: 'State Machine + Lock', tone: 'blue' },
+      { id: 'pg', x: 404, y: 34, w: 154, h: 74, title: 'PostgreSQL', subtitle: 'ACID & Optimistic Lock', tone: 'slate' },
+      { id: 'redis', x: 404, y: 158, w: 154, h: 76, title: 'Redis Cache', subtitle: 'Fast Payment Lookup', tone: 'emerald' },
+      { id: 'kafka', x: 594, y: 92, w: 142, h: 84, title: 'Apache Kafka', subtitle: 'Post-Commit Events', tone: 'violet' },
+    ],
+    edges: [
+      { fromX: 166, fromY: 134, toX: 204, toY: 134, label: 'REST' },
+      { fromX: 362, fromY: 114, toX: 404, toY: 72 },
+      { fromX: 362, fromY: 154, toX: 404, toY: 196 },
+      { fromX: 558, fromY: 72, toX: 594, toY: 120, label: 'Commit' },
+    ],
+  },
+  'project-igtb': {
+    caption: 'Corporate Transaction Banking Architecture (GCC & India)',
+    nodes: [
+      { id: 'ng', x: 24, y: 92, w: 142, h: 84, title: 'Angular Dashboards', subtitle: 'Checker / Authorizer', tone: 'blue' },
+      { id: 'cf', x: 204, y: 92, w: 158, h: 84, title: 'Spring Boot & Sec', subtitle: 'Cloudflare + RBAC', tone: 'emerald' },
+      { id: 'pay', x: 404, y: 34, w: 154, h: 74, title: 'Payment Rails', subtitle: 'AANI / SADAD / EGY', tone: 'violet' },
+      { id: 'ora', x: 404, y: 158, w: 154, h: 76, title: 'Oracle / PostgreSQL', subtitle: 'Audit & Statements', tone: 'slate' },
+      { id: 'fms', x: 594, y: 92, w: 142, h: 84, title: 'SAS FMS & Rules', subtitle: 'KSA / RBI Compliance', tone: 'blue' },
+    ],
+    edges: [
+      { fromX: 166, fromY: 134, toX: 204, toY: 134, label: 'HTTPS' },
+      { fromX: 362, fromY: 114, toX: 404, toY: 72 },
+      { fromX: 362, fromY: 154, toX: 404, toY: 196 },
+      { fromX: 558, fromY: 114, toX: 594, toY: 134 },
+    ],
+  },
 };
 
 interface ArchitectureSvgProps {

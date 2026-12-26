@@ -13,8 +13,9 @@ import type {
 /**
  * SINGLE SOURCE OF TRUTH FOR PORTFOLIO CONTENT
  * --------------------------------------------
- * Replace the placeholder fields marked `isPlaceholder` or bracketed `[...]`
- * with your verified personal details, real GitHub repository URLs, and resume PDF.
+ * Populated with verified details from Mahesh Mandem's LinkedIn
+ * (https://www.linkedin.com/in/mahesh-mandem/) and GitHub
+ * (https://github.com/MaheshMandem).
  */
 export const profileConfig: ProfileConfig = {
   displayName: 'Mahesh',
@@ -23,41 +24,42 @@ export const profileConfig: ProfileConfig = {
   heroHeadline:
     'Building Intelligent Applications with Java, Generative AI & Modern Web Technologies.',
   heroDescription:
-    'I engineer scalable full-stack applications and AI-powered enterprise solutions, combining Java backend engineering, modern frontend technologies, and Generative AI to solve real-world problems.',
-  availabilityBadge: 'Open to GenAI Full Stack Java Roles',
-  location: 'Chennai, India',
-  email: 'mahesh.dev@example.com', // Replace with your preferred public contact email
+    'I engineer scalable full-stack applications and AI-powered enterprise solutions, combining 4+ years of Java & Spring Boot banking engineering with modern Angular/React frontends and Generative AI.',
+  availabilityBadge: 'Consultant @ Intellect Design (iGTB) · 4+ Yrs Java & Banking',
+  location: 'Chennai, Tamil Nadu, India',
+  email: 'maheshmandem0@gmail.com',
   githubUsername: 'MaheshMandem',
   githubUrl: 'https://github.com/MaheshMandem',
-  linkedinUrl: 'https://www.linkedin.com/in/your-linkedin-profile', // Replace with your LinkedIn URL
+  linkedinUrl: 'https://www.linkedin.com/in/mahesh-mandem/',
   resumePath: './Mahesh_Resume_Template.pdf',
-  resumeDownloadName: 'Mahesh_GenAI_FullStack_Java_Resume.pdf',
-  contactFormEndpoint: '', // Optional: paste your Formspree URL e.g. 'https://formspree.io/f/xxxxxxx'
-  assistantProxyUrl: '', // Optional: secure backend proxy URL e.g. '/api/assistant' (never place API keys here)
+  resumeDownloadName: 'Mahesh_Mandem_GenAI_FullStack_Java_Resume.pdf',
+  /** Optional Formspree or Web3Forms endpoint for background form submission */
+  contactFormEndpoint: '',
+  /** Optional secure backend proxy URL (never place provider API keys in frontend code) */
+  assistantProxyUrl: '',
   assistantEnabled: true,
-  isPersonalInfoPlaceholder: true,
+  isPersonalInfoPlaceholder: false,
 };
 
 export const heroTechNodes = [
-  { name: 'Java', role: 'Core Enterprise Runtime', color: 'blue' as const },
-  { name: 'Spring Boot', role: 'Microservices & REST APIs', color: 'blue' as const },
+  { name: 'Java', role: 'Java 17 Enterprise & Banking Core', color: 'blue' as const },
+  { name: 'Spring Boot', role: 'Spring Boot 3, Security & REST APIs', color: 'blue' as const },
   { name: 'Gemini', role: 'Multimodal & Tool Calling', color: 'violet' as const },
   { name: 'Claude', role: 'Reasoning & Code Workflows', color: 'violet' as const },
-  { name: 'Angular', role: 'Enterprise Web UI', color: 'blue' as const },
-  { name: 'React', role: 'Interactive Interfaces', color: 'blue' as const },
+  { name: 'Angular', role: 'Corporate Banking Dashboards', color: 'blue' as const },
+  { name: 'React', role: 'Modern TypeScript Interfaces', color: 'blue' as const },
   { name: 'AI / RAG', role: 'Spring AI & LangChain4j', color: 'violet' as const },
 ];
 
 export const aboutContent = {
   eyebrow: 'ABOUT ME',
-  title: 'Bridging Enterprise Java Reliability with Practical Generative AI',
+  title: 'Bank-Grade Java Engineering Meets Practical Generative AI',
   paragraphs: [
-    'I focus on full-stack software engineering where robust Java and Spring Boot backends meet responsive Angular and React interfaces—augmented by production-minded Generative AI integrations.',
-    'Rather than treating LLMs as isolated prototypes, I design end-to-end systems with strong API contracts, secure authentication, relational and vector data modeling, retrieval-augmented generation (RAG), and deterministic tool calling.',
-    'My engineering interests center on scalable distributed architecture, clean maintainable codebases, automated evaluation pipelines, and intelligent enterprise workflows that remain observable and cost-aware in production.',
+    'For 4+ years at Intellect Design Arena (iGTB), I have built the backend and full-stack workflows behind corporate digital transaction banking platforms used by banks across the UAE, Saudi Arabia, Egypt, and India—including Emirates National Bank of Dubai (ENBD).',
+    'My production work sits where high-stakes payments, regulatory compliance, and full-stack engineering meet: Egypt government payment integrations, AANI QR payments, SADAD bill-payment aggregation, KSA Phase 1 & 2 mandates, RBI account validation, SAS Fraud Management integration, and Angular checker/releaser/authorizer dashboards.',
+    'Outside client delivery, I build FinOpsX—an open-source Spring Boot 3, Kafka, Redis, and PostgreSQL payments microservice with idempotent APIs and a deterministic state machine—while actively expanding into enterprise Generative AI architecture (Spring AI, LangChain4j, RAG, tool calling, and MCP).',
   ],
-  profilePlaceholderNote:
-    'Personal bio specifics (years of experience, domain industries, and location) are kept as placeholders until verified resume details are added in src/data/portfolioData.ts.',
+  profilePlaceholderNote: '',
   capabilities: [
     'Enterprise application development',
     'Java and Spring Boot backend engineering',
@@ -67,8 +69,8 @@ export const aboutContent = {
     'Retrieval-Augmented Generation (RAG)',
     'AI agents and tool calling',
     'REST API development',
-    'Database architecture',
-    'Cloud deployment and DevOps',
+    'Database architecture (Oracle SQL & PostgreSQL)',
+    'Cloudflare security, Docker & CI/CD',
     'Scalable and maintainable software architecture',
   ],
 };
@@ -78,44 +80,46 @@ export const skillCategories: SkillCategory[] = [
     id: 'backend',
     title: 'Backend Engineering',
     description:
-      'Enterprise API design, security, persistence, and modular service architecture on the JVM.',
+      'Bank-grade Java & Spring Boot API design, idempotency, security, Kafka events, and automated testing.',
     icon: 'server',
     accent: 'blue',
     skills: [
-      { name: 'Java', maturity: 'Experienced', note: 'Core language for enterprise services' },
-      { name: 'Spring Boot', maturity: 'Experienced', note: 'REST services, auto-config, actuators' },
-      { name: 'Spring MVC', maturity: 'Experienced', note: 'Controllers, validation, exception handling' },
-      { name: 'Spring Security', maturity: 'Experienced', note: 'JWT, OAuth2, role-based access control' },
-      { name: 'Spring Data JPA', maturity: 'Experienced', note: 'Repositories, specifications, pagination' },
-      { name: 'Hibernate', maturity: 'Experienced', note: 'ORM mapping, fetch tuning, transactions' },
-      { name: 'Microservices', maturity: 'Currently Learning', note: 'Service boundaries & resilience patterns' },
-      { name: 'REST APIs', maturity: 'Experienced', note: 'OpenAPI contracts, versioning, status semantics' },
-      { name: 'Maven', maturity: 'Experienced', note: 'Multi-module builds & dependency lifecycle' },
+      { name: 'Java', maturity: 'Experienced', note: 'Java 17 across iGTB & FinOpsX' },
+      { name: 'Spring Boot', maturity: 'Experienced', note: 'Spring Boot 3 microservices & APIs' },
+      { name: 'Spring MVC', maturity: 'Experienced', note: 'Controllers, validation & error handling' },
+      { name: 'Spring Security', maturity: 'Experienced', note: 'Banking API security & FinOpsX' },
+      { name: 'Spring Data JPA', maturity: 'Experienced', note: 'Repositories & optimistic locking' },
+      { name: 'Hibernate', maturity: 'Experienced', note: 'ORM persistence & transactional safety' },
+      { name: 'Microservices', maturity: 'Experienced', note: 'iGTB & FinOpsX payment services' },
+      { name: 'Apache Kafka', maturity: 'Experienced', note: 'Post-commit keyed payment events' },
+      { name: 'REST APIs', maturity: 'Experienced', note: 'CBX BO onboarding & idempotent APIs' },
+      { name: 'JUnit 5 & Mockito', maturity: 'Experienced', note: 'Automated MockMvc & CI test suites' },
+      { name: 'Maven', maturity: 'Experienced', note: 'Enterprise Java dependency & build lifecycle' },
     ],
   },
   {
     id: 'frontend',
     title: 'Frontend Engineering',
     description:
-      'Type-safe, accessible web applications built for complex enterprise workflows.',
+      'Enterprise Angular banking workflows and modern responsive React + TypeScript interfaces.',
     icon: 'layout',
     accent: 'blue',
     skills: [
-      { name: 'Angular', maturity: 'Experienced', note: 'Enterprise SPAs, services, reactive forms' },
-      { name: 'React', maturity: 'Experienced', note: 'Component composition, hooks, state flows' },
-      { name: 'TypeScript', maturity: 'Experienced', note: 'Strict typing & shared API models' },
-      { name: 'JavaScript', maturity: 'Experienced', note: 'ES2022+, async flows, browser APIs' },
-      { name: 'HTML5', maturity: 'Experienced', note: 'Semantic markup & accessibility landmarks' },
-      { name: 'CSS3', maturity: 'Experienced', note: 'Flexbox, Grid, custom properties' },
-      { name: 'Tailwind CSS', maturity: 'Experienced', note: 'Design tokens & responsive systems' },
-      { name: 'Responsive UI', maturity: 'Experienced', note: 'Mobile-first layouts & keyboard navigation' },
+      { name: 'Angular', maturity: 'Experienced', note: 'Checker, Releaser & Authorizer banking UIs' },
+      { name: 'React', maturity: 'Currently Learning', note: 'Component architecture & modern hooks' },
+      { name: 'TypeScript', maturity: 'Experienced', note: 'Strict typing across Angular & React' },
+      { name: 'JavaScript', maturity: 'Experienced', note: 'Client-side validation & UI workflows' },
+      { name: 'HTML5', maturity: 'Experienced', note: 'Semantic markup & accessible forms' },
+      { name: 'CSS3', maturity: 'Experienced', note: 'Responsive corporate dashboard styling' },
+      { name: 'Tailwind CSS', maturity: 'Currently Learning', note: 'Design tokens & utility-first layouts' },
+      { name: 'Responsive UI', maturity: 'Experienced', note: 'Mobile banking dashboard optimization' },
     ],
   },
   {
     id: 'genai',
     title: 'Generative AI & LLM Engineering',
     description:
-      'Grounded LLM systems, RAG orchestration, structured tool calling, and Java AI frameworks.',
+      'Active engineering focus on grounded LLM systems, RAG pipelines, structured tool calling, and Java AI frameworks.',
     icon: 'sparkles',
     accent: 'violet',
     skills: [
@@ -139,14 +143,15 @@ export const skillCategories: SkillCategory[] = [
     id: 'database',
     title: 'Databases',
     description:
-      'Relational data integrity, caching layers, document stores, and vector similarity search.',
+      'Relational integrity for financial ledgers, Redis caching, and vector similarity search.',
     icon: 'database',
     accent: 'blue',
     skills: [
-      { name: 'PostgreSQL', maturity: 'Experienced', note: 'Relational schemas, indexing, JSONB' },
-      { name: 'MySQL', maturity: 'Experienced', note: 'Transactional queries & schema design' },
-      { name: 'MongoDB', maturity: 'Currently Learning', note: 'Flexible document storage & logs' },
-      { name: 'Redis', maturity: 'Currently Learning', note: 'Response caching, sessions, rate limits' },
+      { name: 'Oracle Database', maturity: 'Experienced', note: 'Enterprise banking SQL & statements' },
+      { name: 'PostgreSQL', maturity: 'Experienced', note: 'ENBD & FinOpsX transactional storage' },
+      { name: 'Redis', maturity: 'Experienced', note: 'Payment lookup caching & rate limiting' },
+      { name: 'MySQL', maturity: 'Currently Learning', note: 'Relational query optimization' },
+      { name: 'MongoDB', maturity: 'Currently Learning', note: 'Document persistence & audit logs' },
       { name: 'Vector Databases', maturity: 'Currently Learning', note: 'HNSW indexing & hybrid retrieval' },
       { name: 'pgvector / Chroma', maturity: 'Currently Learning', note: 'Embedding persistence & similarity queries' },
     ],
@@ -155,33 +160,34 @@ export const skillCategories: SkillCategory[] = [
     id: 'cloud',
     title: 'Cloud & DevOps',
     description:
-      'Containerized packaging, version control, automated pipelines, and production web serving.',
+      'Containerized packaging, infrastructure security, CI/CD automation, and version control.',
     icon: 'cloud',
     accent: 'blue',
     skills: [
-      { name: 'Docker', maturity: 'Currently Learning', note: 'Multi-stage Java & Node containers' },
+      { name: 'Docker', maturity: 'Experienced', note: 'Docker Compose & containerized Java stacks' },
+      { name: 'Cloudflare', maturity: 'Experienced', note: 'Banking infrastructure security integration' },
+      { name: 'Git', maturity: 'Experienced', note: 'Enterprise branching & release workflows' },
+      { name: 'GitHub', maturity: 'Experienced', note: 'Repositories, Actions CI & Pages' },
+      { name: 'CI/CD', maturity: 'Experienced', note: 'GitHub Actions automated test pipelines' },
+      { name: 'Linux', maturity: 'Experienced', note: 'Server diagnostics & container tooling' },
       { name: 'AWS', maturity: 'Currently Learning', note: 'Compute, RDS, S3 & secret management' },
-      { name: 'Git', maturity: 'Experienced', note: 'Branching, rebasing & clean history' },
-      { name: 'GitHub', maturity: 'Experienced', note: 'PR reviews, Actions & GitHub Pages' },
-      { name: 'CI/CD', maturity: 'Currently Learning', note: 'Automated build, test & deploy workflows' },
-      { name: 'Linux', maturity: 'Experienced', note: 'Shell tooling, systemd & process inspection' },
-      { name: 'Nginx', maturity: 'Currently Learning', note: 'Reverse proxy, TLS & SSE buffering' },
+      { name: 'Nginx', maturity: 'Currently Learning', note: 'Reverse proxy, TLS & SSE streaming' },
     ],
   },
   {
     id: 'architecture',
     title: 'Software Architecture',
     description:
-      'Designing observable, decoupled systems that scale cleanly under enterprise constraints.',
+      'Designing idempotent, auditable, compliant systems built for high-trust domains.',
     icon: 'layers',
     accent: 'violet',
     skills: [
-      { name: 'Layered & Clean Architecture', maturity: 'Experienced' },
-      { name: 'RESTful Contract Design', maturity: 'Experienced' },
-      { name: 'JWT & Role-Based Security', maturity: 'Experienced' },
+      { name: 'Idempotent API & State Machines', maturity: 'Experienced' },
+      { name: 'Regulatory & Fraud Integration', maturity: 'Experienced' },
+      { name: 'Event-Driven Messaging (Kafka)', maturity: 'Experienced' },
       { name: 'RAG Pipeline Architecture', maturity: 'Currently Learning' },
       { name: 'LLM Gateway & Rate Limiting', maturity: 'Currently Learning' },
-      { name: 'Containerized Deployment', maturity: 'Currently Learning' },
+      { name: 'Clean Layered Spring Design', maturity: 'Experienced' },
     ],
   },
 ];
@@ -189,15 +195,94 @@ export const skillCategories: SkillCategory[] = [
 /**
  * FEATURED PROJECTS & REFERENCE ARCHITECTURES
  * -------------------------------------------
- * Per portfolio guidelines: Real production projects should appear first once added.
- * The four concepts below are explicitly labeled 'Reference Architecture' so they
- * showcase full-stack Java + GenAI engineering depth without falsely claiming
- * existing production deployments.
+ * Real production & open-source projects appear first, followed by explicitly
+ * labeled Reference Architecture blueprints for GenAI enterprise patterns.
  */
 export const projectCaseStudies: ProjectCaseStudy[] = [
   {
+    id: 'finopsx-payments-microservice',
+    code: 'REAL PROJECT 01',
+    title: 'FinOpsX — Idempotent Payments Microservice',
+    tagline:
+      'Open-source payments backend modeled on bank-grade transaction systems using Java 17, Spring Boot 3, Kafka, Redis, and PostgreSQL.',
+    status: 'Production Project',
+    description:
+      'An open-source payments microservice engineered to demonstrate strict financial correctness: Idempotency-Key request deduplication, an optimistic-locking payment state machine, post-commit Kafka event publishing, Redis lookup caching, and automated CI testing.',
+    businessProblem:
+      'Network timeouts and client retries in payment APIs risk duplicate fund transfers or corrupted payment states when concurrent updates race.',
+    solution:
+      'Built a Spring Boot 3 service enforcing Idempotency-Key checks, an explicit state machine (Initiated → Processing → Completed/Failed) backed by JPA optimistic locking, Redis caching for fast lookups, Spring Security enforcement, and Kafka events published only after database transaction commit.',
+    architecture:
+      'Payment Client (Idempotency-Key) → Spring Security REST API → Payment State Machine + Optimistic Locking → PostgreSQL (ACID) + Redis Cache → Apache Kafka (keyed post-commit events).',
+    diagramId: 'project-finopsx',
+    technologies: [
+      'Java',
+      'Spring Boot',
+      'Spring Data JPA',
+      'Spring Security',
+      'PostgreSQL',
+      'Apache Kafka',
+      'Redis',
+      'Docker',
+      'JUnit 5',
+      'GitHub Actions',
+    ],
+    contributions: [
+      'Implemented Idempotency-Key handling so client retries never create duplicate payment records.',
+      'Designed the Initiated → Processing → Completed/Failed state machine with optimistic locking and consistent 400/401/404/409 error semantics.',
+      'Configured post-commit Kafka publishing keyed by payment ID and wrote 18 automated JUnit 5 / Mockito / MockMvc tests running on every push via GitHub Actions with Docker Compose.',
+    ],
+    challenges: [
+      'Preventing dual-write inconsistencies between PostgreSQL commits and Apache Kafka event publication.',
+      'Blocking illegal or concurrent state transitions under simultaneous API retries using optimistic locking.',
+      'Keeping Redis payment lookup cache coherent with ACID state transitions.',
+    ],
+    githubUrl: 'https://github.com/MaheshMandem/Finopsx',
+    liveDemoUrl: '',
+  },
+  {
+    id: 'igtb-corporate-transaction-banking',
+    code: 'REAL PROJECT 02',
+    title: 'Corporate Digital Transaction Banking Platform (iGTB)',
+    tagline:
+      'Enterprise multi-country payment rails, regulatory compliance, fraud integration, and Angular approval workflows for banks across GCC & India.',
+    status: 'Production Project',
+    description:
+      'Production corporate transaction banking engineering delivered at Intellect Design Arena Ltd (iGTB) for regional banks including Emirates National Bank of Dubai (ENBD) across the UAE, Saudi Arabia, Egypt, and India.',
+    businessProblem:
+      'Corporate banking clients across multiple jurisdictions require compliant, auditable digital payment initiation, multi-level authorization, real-time fraud checks, and multi-format statement exports under strict central bank mandates.',
+    solution:
+      'Delivered end-to-end Java/Spring Boot/Oracle backend modules and Angular Checker/Releaser/Authorizer UI workflows spanning Egypt government integrations, AANI QR & SADAD bill payments, bulk payments, automated CBX BO onboarding APIs, SAS Fraud Management, and multi-format PDF/Excel reporting.',
+    architecture:
+      'Angular Corporate Dashboards (Checker/Releaser/Authorizer) → Cloudflare & Spring Security Gateway → Java / Spring Boot Services → Regional Payment Rails (AANI / SADAD / EGY) + SAS FMS + Oracle / PostgreSQL.',
+    diagramId: 'project-igtb',
+    technologies: [
+      'Java',
+      'Spring Boot',
+      'Spring Security',
+      'Angular',
+      'REST APIs',
+      'Oracle Database',
+      'PostgreSQL',
+      'Cloudflare',
+      'Git',
+    ],
+    contributions: [
+      'Implemented KSA Phase 1 & 2 mandates, RBI domestic payment account validation, Geo-Location tracking (EGY CBE, KSA, IND), beneficiary cooling periods, and SAS Fraud Detection Management System (FMS) integration.',
+      'Delivered EGY Government Payment Integrations (MVP1 & MVP2), AANI QR Code Payments (ENBD/EI), SADAD Aggregator workflows, businessONLINE bulk payments, Direct Debit, and Corporate Tax modules.',
+      'Built automated CBX BO onboarding REST APIs, India multi-statement PDF/Excel exports, Split-PDF views, and unified Angular Checker/Releaser/Authorizer dashboards with strict BIC validation and PEN-test remediations.',
+    ],
+    challenges: [
+      'Coordinating country-specific central bank regulations (KSA, UAE, Egypt, India) within shared core banking workflows.',
+      'Remediating PEN-test and client-side PDF export security findings while maintaining Day-0 production stability.',
+      'Improving mobile and desktop Angular dashboard responsiveness across complex corporate authorization hierarchies.',
+    ],
+    githubUrl: '',
+    liveDemoUrl: '',
+  },
+  {
     id: 'enterprise-ai-knowledge-assistant',
-    code: 'PROJECT 01',
+    code: 'BLUEPRINT 01',
     title: 'Enterprise AI Knowledge Assistant',
     tagline:
       'Grounded RAG platform for querying internal PDFs, SOPs, and engineering documentation with verifiable citations.',
@@ -205,7 +290,7 @@ export const projectCaseStudies: ProjectCaseStudy[] = [
     description:
       'An end-to-end Retrieval-Augmented Generation architecture designed to ingest enterprise documents, generate vector embeddings, and deliver context-aware answers backed by inline source citations and persistent conversation history.',
     businessProblem:
-      'Engineering and operations teams lose hours searching across fragmented PDF manuals, policy docs, and Confluence exports—while ungrounded LLMs hallucinate internal procedures.',
+      'Engineering and operations teams lose hours searching across fragmented PDF manuals, regulatory mandates, and internal exports—while ungrounded LLMs hallucinate internal procedures.',
     solution:
       'A Spring Boot + Spring AI / LangChain4j backend paired with an Angular or React workspace that chunks uploaded PDFs, indexes embeddings in pgvector/Chroma, enforces metadata-filtered similarity search, and streams Gemini or Claude responses with clickable page citations.',
     architecture:
@@ -238,7 +323,7 @@ export const projectCaseStudies: ProjectCaseStudy[] = [
   },
   {
     id: 'ai-powered-customer-support-platform',
-    code: 'PROJECT 02',
+    code: 'BLUEPRINT 02',
     title: 'AI-Powered Customer Support Platform',
     tagline:
       'Intelligent triage, automated draft/reply workflows, and seamless human-agent handover built on Spring Boot.',
@@ -280,7 +365,7 @@ export const projectCaseStudies: ProjectCaseStudy[] = [
   },
   {
     id: 'ai-developer-assistant',
-    code: 'PROJECT 03',
+    code: 'BLUEPRINT 03',
     title: 'AI Developer Assistant',
     tagline:
       'Context-aware code explanation, technical document analysis, and tool-calling workflow assistant.',
@@ -322,7 +407,7 @@ export const projectCaseStudies: ProjectCaseStudy[] = [
   },
   {
     id: 'enterprise-ai-analytics-dashboard',
-    code: 'PROJECT 04',
+    code: 'BLUEPRINT 04',
     title: 'Enterprise AI Analytics Dashboard',
     tagline:
       'Natural language analytics, KPI visualization, and automated executive report synthesis with secure APIs.',
@@ -334,7 +419,7 @@ export const projectCaseStudies: ProjectCaseStudy[] = [
     solution:
       'A security-first Spring Boot analytics API that pairs structured chart endpoints with an allow-listed Natural-Language-to-Query translator (using schema metadata + read-only DB views) and AI-generated executive summaries.',
     architecture:
-      'Angular / React Dashboard → Spring Boot Analytics & RBAC Layer → Semantic Query Validator (Read-Only Views) → PostgreSQL / MySQL → LLM Narrative Report Synthesizer.',
+      'Angular / React Dashboard → Spring Boot Analytics & RBAC Layer → Semantic Query Validator (Read-Only Views) → PostgreSQL / Oracle → LLM Narrative Report Synthesizer.',
     diagramId: 'project-analytics',
     technologies: [
       'Java',
@@ -342,7 +427,7 @@ export const projectCaseStudies: ProjectCaseStudy[] = [
       'Spring Security',
       'Spring Data JPA',
       'PostgreSQL',
-      'MySQL',
+      'Oracle Database',
       'React',
       'Angular',
       'TypeScript',
@@ -478,10 +563,10 @@ LIMIT 5;`,
       'Models never execute raw database or shell operations directly; every call passes through an allow-listed Java service.',
     stack: ['Spring AI', 'Function Calling', 'Spring Security'],
     codeLanguage: 'java',
-    codeSnippet: `@Tool(description = "Fetch read-only order status by verified order ID")
-public OrderStatusDto getOrderStatus(@P("Order ID") String orderId) {
-  authorizationService.verifyAccess(orderId);
-  return orderService.findStatus(orderId);
+    codeSnippet: `@Tool(description = "Fetch read-only payment status by verified payment ID")
+public PaymentStatusDto getPaymentStatus(@P("Payment ID") String paymentId) {
+  authorizationService.verifyAccess(paymentId);
+  return paymentService.findStatus(paymentId);
 }`,
   },
   {
@@ -532,7 +617,7 @@ String SYSTEM_RULE = """
     codeLanguage: 'java',
     codeSnippet: `@Test
 void ragAnswerMustCiteRetrievedChunk() {
-  RagResult res = ragService.ask("How is JWT refreshed?");
+  RagResult res = ragService.ask("How is idempotency enforced?");
   assertThat(res.citations()).isNotEmpty();
   assertThat(res.faithfulnessScore()).isGreaterThanOrEqualTo(0.85);
 }`,
@@ -545,14 +630,14 @@ export const architectureBlueprints: ArchitectureDiagramSpec[] = [
     tabLabel: '01. Full-Stack Flow',
     title: 'Frontend → Backend → Database Architecture',
     summary:
-      'Clean separation between a responsive Angular/React client, stateless Spring Boot REST/SSE APIs, Redis caching, and PostgreSQL persistence.',
+      'Clean separation between a responsive Angular/React client, stateless Spring Boot REST/SSE APIs, Redis caching, and PostgreSQL/Oracle persistence.',
     keyPatterns: [
       'Typed DTO contracts shared across Angular/React and Spring Boot',
       'Stateless JWT authentication via Spring Security filter chain',
-      'Read-through Redis caching for frequent metadata and session lookups',
+      'Read-through Redis caching for frequent metadata and payment lookups',
     ],
     resilienceFocus:
-      'Global @RestControllerAdvice error envelopes, request validation, and connection pool tuning (HikariCP).',
+      'Global @RestControllerAdvice error envelopes, idempotency validation, and connection pool tuning (HikariCP).',
   },
   {
     id: 'springboot-arch',
@@ -562,11 +647,11 @@ export const architectureBlueprints: ArchitectureDiagramSpec[] = [
       'Modular layered backend separating web controllers, security guards, domain services, JPA repositories, and external AI client adapters.',
     keyPatterns: [
       'Controller layer handles HTTP/SSE serialization & Bean Validation only',
-      'Service layer enforces transactional boundaries and business rules',
+      'Service layer enforces transactional boundaries and state-machine rules',
       'Adapter interfaces decouple Spring AI / LangChain4j providers from core domain logic',
     ],
     resilienceFocus:
-      'Constructor dependency injection, unit-testable domain services, and Actuator health/metrics endpoints.',
+      'Constructor dependency injection, JUnit 5 + Mockito automated tests, and Actuator health/metrics endpoints.',
   },
   {
     id: 'rag-pipeline',
@@ -613,13 +698,13 @@ export const architectureBlueprints: ArchitectureDiagramSpec[] = [
   {
     id: 'docker-cloud',
     tabLabel: '06. Docker & Cloud',
-    title: 'Docker & AWS Cloud Deployment Architecture',
+    title: 'Docker & Cloud Deployment Architecture',
     summary:
-      'Automated CI/CD build pipeline packaging static frontend assets and multi-stage Spring Boot containers behind Nginx on AWS.',
+      'Automated CI/CD build pipeline packaging static frontend assets and multi-stage Spring Boot containers behind Nginx / Cloudflare.',
     keyPatterns: [
-      'GitHub Actions runs typecheck, tests, and multi-stage Docker builds',
-      'Nginx reverse proxy terminates TLS and configures SSE streaming headers',
-      'Managed RDS PostgreSQL (with pgvector) and ElastiCache Redis in private subnets',
+      'GitHub Actions runs typecheck, JUnit/MockMvc tests, and Docker builds',
+      'Nginx / Cloudflare terminates TLS and enforces security headers',
+      'Managed PostgreSQL (with pgvector) and Redis in private subnets',
     ],
     resilienceFocus:
       'Non-root container users, externalized secrets, and health-checked rolling deployments.',
@@ -628,29 +713,91 @@ export const architectureBlueprints: ArchitectureDiagramSpec[] = [
 
 export const experienceTimeline: ExperienceItem[] = [
   {
-    id: 'exp-placeholder-1',
-    company: '[Company Name — Replace with Verified Employer]',
-    jobTitle: '[Full Stack Java Developer / Software Engineer]',
-    dates: '[Month Year – Present / Month Year]',
-    location: '[City / Remote]',
-    isPlaceholder: true,
+    id: 'igtb-consultant',
+    company: 'Intellect Design Arena Ltd (iGTB)',
+    jobTitle: 'Consultant — Java Backend & Full Stack Banking Engineer',
+    dates: 'Dec 2025 – Present',
+    location: 'Chennai / Dubai',
+    isPlaceholder: false,
     technologies: [
       'Java',
       'Spring Boot',
       'Spring Security',
-      'Angular / React',
-      'PostgreSQL / MySQL',
+      'Angular',
       'REST APIs',
-      'Docker',
+      'Oracle Database',
+      'Cloudflare',
+      'Transactional Banking',
     ],
     responsibilities: [
-      '[Placeholder: Replace with your verified backend & frontend development responsibilities — e.g., designing RESTful APIs in Spring Boot and building responsive UI modules.]',
-      '[Placeholder: Replace with database schema design, authentication, or integration responsibilities.]',
-      '[Placeholder: Replace with code reviews, testing, and deployment collaboration responsibilities.]',
+      'Regulatory & Security Compliance: Implemented KSA Phase 1 & 2 mandates (License Disclosure, Basket WPS PDF), enforced RBI domestic payment account validation for India, deployed Geo-Location tracking (EGY CBE, KSA, IND), remediated EGY PEN-test vulnerabilities, integrated Cloudflare, enforced beneficiary cooling periods, and integrated SAS Fraud Detection Management System (FMS).',
+      'Payment Integrations & Banking Modules: Delivered EGY Government Payment Integrations (MVP1 & MVP2) with client-specific daily limit increases, launched AANI QR Code Payments (ENBD/EI), integrated the SADAD Aggregator, and engineered businessONLINE bulk payments, Direct Debit (CBX/CNR, Phase 2 Arabic), and Corporate Tax payment modules.',
+      'Frontend UI/UX (Angular): Unified Checker, Releaser, and Authorizer dashboards for migrated clients, improved mobile dashboard performance, enforced strict BIC validation across Bulk/Basket/Template flows, resolved cut-off date & GPSSA/SDMC-Card defects, and integrated the businessONLINE Client Survey module.',
+      'Backend Optimization & Data Export: Developed REST APIs for automated CBX BO onboarding, rolled out India multi-statement PDF & Excel downloads, built customizable statement sorting and Split-PDF views, and stabilized production via Day-0 scheme scripts and POI Jar upgrades.',
     ],
     contributions: [
-      '[Placeholder: Describe real technical contributions you personally delivered without inventing metrics.]',
-      '[Placeholder: Note any Generative AI, automation, or architectural improvements introduced in your role.]',
+      'Owned end-to-end delivery across regulated multi-country corporate banking platforms spanning UAE, Saudi Arabia, Egypt, and India.',
+      'Hardened payment initiation, PDF export security, and fraud/compliance checks across web and host-to-host channels.',
+    ],
+    verifiedAchievements: [],
+  },
+  {
+    id: 'igtb-associate-consultant',
+    company: 'Intellect Design Arena Ltd (iGTB)',
+    jobTitle: 'Associate Consultant',
+    dates: 'Oct 2023 – Dec 2025',
+    location: 'Chennai, Tamil Nadu, India · Remote',
+    isPlaceholder: false,
+    technologies: [
+      'Java',
+      'Spring Boot',
+      'Oracle Database',
+      'PostgreSQL',
+      'Servlet',
+      'Angular',
+      'JavaScript',
+      'HTML5 / CSS3',
+      'Postman',
+      'Git',
+    ],
+    responsibilities: [
+      'Engineered backend services and enterprise banking modules supporting Emirates National Bank of Dubai (ENBD) digital transaction banking workflows.',
+      'Built and tested full-stack Java, Servlet, Spring Boot, Oracle/PostgreSQL, and Angular features alongside REST API validation in Postman.',
+    ],
+    contributions: [
+      'Delivered multi-tier corporate banking enhancements combining relational Oracle/PostgreSQL queries with Java backend services and Angular UIs.',
+    ],
+    verifiedAchievements: [],
+  },
+  {
+    id: 'igtb-project-engineer',
+    company: 'Intellect Design Arena Ltd (iGTB)',
+    jobTitle: 'Project Engineer',
+    dates: 'Sep 2022 – Oct 2023',
+    location: 'Chennai, Tamil Nadu, India',
+    isPlaceholder: false,
+    technologies: ['Java', 'SQL', 'Enterprise Banking'],
+    responsibilities: [
+      'Contributed to core engineering tasks and product delivery across Intellect Global Transaction Banking (iGTB) modules.',
+    ],
+    contributions: [
+      'Progressed from Internship Trainee to Project Engineer and Associate Consultant within iGTB.',
+    ],
+    verifiedAchievements: [],
+  },
+  {
+    id: 'igtb-intern',
+    company: 'Intellect Design Arena Ltd (iGTB)',
+    jobTitle: 'Internship Trainee',
+    dates: 'Feb 2022 – Aug 2022',
+    location: 'Chennai, Tamil Nadu, India',
+    isPlaceholder: false,
+    technologies: ['Java', 'SQL', 'Web Fundamentals'],
+    responsibilities: [
+      'Completed enterprise software engineering training and onboarding on Java and transaction banking systems.',
+    ],
+    contributions: [
+      'Transitioned directly into full-time Project Engineer role upon completing the 7-month internship.',
     ],
     verifiedAchievements: [],
   },
@@ -659,34 +806,58 @@ export const experienceTimeline: ExperienceItem[] = [
 export const educationList: EducationItem[] = [
   {
     id: 'edu-placeholder-1',
-    degree: '[Your Degree — e.g., B.E. / B.Tech / MCA in Computer Science]',
+    degree: '[Add Academic Degree — Not Yet Listed on LinkedIn]',
     institution: '[University / College Name]',
-    period: '[Start Year – Graduation Year]',
+    period: '[Graduation Year]',
     details:
-      '[Placeholder: Add verified academic focus areas such as Data Structures, OOP in Java, DBMS, Operating Systems, and Software Engineering.]',
+      'Education is not currently populated on your LinkedIn profile. Add your verified degree and institution in src/data/portfolioData.ts when ready.',
     isPlaceholder: true,
   },
 ];
 
 export const certificationsAndLearning: CertificationItem[] = [
   {
-    id: 'cert-1',
-    title: '[Add Verified Java / Spring / Cloud Certification]',
-    issuer: '[Issuing Organization — e.g., Oracle / AWS / VMware]',
+    id: 'cert-dsa-java',
+    title: 'Data Structures And Algorithms — Java Programming',
+    issuer: 'MAANG Careers',
     category: 'Certification',
-    status: 'Placeholder — Replace with verified credential & ID',
-    isPlaceholder: true,
+    status: 'Issued Aug 2024',
+    isPlaceholder: false,
   },
   {
-    id: 'cert-2',
-    title: 'Full Stack Java & Enterprise Web Engineering',
-    issuer: '[Institution / Training Program Name]',
+    id: 'cert-infosys',
+    title: 'Infosys Certified Software Programmer',
+    issuer: 'Infosys',
+    category: 'Certification',
+    status: 'Issued Aug 2021',
+    isPlaceholder: false,
+  },
+  {
+    id: 'cert-oracle-sql',
+    title: 'Course On Oracle SQL Concepts And Commands',
+    issuer: 'EDUCBA',
     category: 'Technical Training',
-    status: 'Placeholder — Update with real training details',
-    isPlaceholder: true,
+    status: 'Issued Jul 2020',
+    isPlaceholder: false,
   },
   {
-    id: 'cert-3',
+    id: 'cert-rpa',
+    title: 'Robotic Process Automation',
+    issuer: 'HCL GUVI',
+    category: 'Technical Training',
+    status: 'Issued Jun 2020 · Credential ID: 9LqSO8o01584Cx1v28',
+    isPlaceholder: false,
+  },
+  {
+    id: 'cert-python-ds',
+    title: 'Python 101 for Data Science & Tableau Essential Training',
+    issuer: 'Cognitive Class (PY0101EN) / LinkedIn Learning',
+    category: 'Technical Training',
+    status: 'Issued Jul 2020 – Mar 2021',
+    isPlaceholder: false,
+  },
+  {
+    id: 'cert-genai-active',
     title: 'Applied Generative AI with Spring AI, LangChain4j, Gemini & Claude',
     issuer: 'Self-Directed Engineering & Architecture Labs',
     category: 'AI & Cloud Learning',
@@ -697,30 +868,30 @@ export const certificationsAndLearning: CertificationItem[] = [
 
 export const featuredRepositories: FeaturedRepo[] = [
   {
-    name: 'enterprise-ai-knowledge-assistant',
+    name: 'Finopsx',
     description:
-      'Reference repository slot for a Spring Boot + Spring AI + pgvector RAG knowledge assistant with document ingestion and source citations.',
-    technologies: ['Java', 'Spring Boot', 'Spring AI', 'pgvector', 'React'],
-    focus: 'RAG & Citation Pipeline',
-    url: '',
-    isPlaceholder: true,
+      'Fintech microservices platform: Spring Boot 3 payment service with Kafka events, Redis caching, PostgreSQL & Spring Security (Java 17).',
+    technologies: ['Java 17', 'Spring Boot 3', 'Kafka', 'Redis', 'PostgreSQL'],
+    focus: 'Idempotent Payments Microservice',
+    url: 'https://github.com/MaheshMandem/Finopsx',
+    isPlaceholder: false,
   },
   {
-    name: 'spring-boot-llm-gateway',
+    name: 'MaheshMandem.github.io',
     description:
-      'Reference repository slot for a multi-provider Gemini & Claude gateway featuring rate limiting, prompt templates, and structured tool calling.',
-    technologies: ['Java', 'Spring Boot', 'Gemini API', 'Claude API', 'Redis'],
-    focus: 'LLM Orchestration & Guardrails',
-    url: '',
-    isPlaceholder: true,
+      'GenAI Full Stack Java Developer portfolio built with React, TypeScript, Tailwind CSS, Framer Motion, and automated GitHub Pages CI/CD.',
+    technologies: ['React', 'TypeScript', 'Tailwind CSS', 'GitHub Actions'],
+    focus: 'Portfolio & System Topologies',
+    url: 'https://github.com/MaheshMandem/MaheshMandem.github.io',
+    isPlaceholder: false,
   },
   {
-    name: 'genai-fullstack-portfolio',
+    name: 'exploratory-data-analysis-app',
     description:
-      'This developer portfolio built with React, TypeScript, Tailwind CSS, Framer Motion, and accessible SVG architecture diagrams.',
-    technologies: ['React', 'TypeScript', 'Tailwind CSS', 'Framer Motion'],
-    focus: 'Frontend Architecture & UI Craft',
-    url: '',
-    isPlaceholder: true,
+      'Streamlit web app for exploratory data analysis: upload a CSV to get summary stats, correlations, and interactive charts.',
+    technologies: ['Python', 'Streamlit', 'Data Analysis'],
+    focus: 'Data Exploration Tooling',
+    url: 'https://github.com/MaheshMandem/exploratory-data-analysis-app',
+    isPlaceholder: false,
   },
 ];

@@ -31,7 +31,9 @@ export type DiagramId =
   | 'project-rag'
   | 'project-support'
   | 'project-dev-assistant'
-  | 'project-analytics';
+  | 'project-analytics'
+  | 'project-finopsx'
+  | 'project-igtb';
 
 export type ProjectStatus = 'Production Project' | 'Reference Architecture';
 
