@@ -54,7 +54,7 @@ function answerFromVerifiedPortfolio(rawQuery: string): string {
   }
 
   if (q.includes('experience') || q.includes('education') || q.includes('cert')) {
-    return `Experience, education, and certifications currently use honest template placeholders in portfolioData.ts until verified personal resume history is added—no employers or metrics are fabricated.`;
+    return `${profileConfig.fullName} has 4+ years of experience at Intellect Design Arena Ltd (iGTB) building corporate digital transaction banking platforms, holds an MCA from Mohan Babu University (2019–2022) and B.Sc. from CNR Arts and Science College, SV University, Tirupati (2016–2019), and holds Java DSA, Infosys, Oracle SQL, RPA, and Python certifications.`;
   }
 
   return `${profileConfig.fullName} is positioned as a ${profileConfig.designation}. ${aboutContent.paragraphs[0]} Try asking about Java/Spring skills, GenAI case studies, the AI Engineering Lab, or contact options.`;

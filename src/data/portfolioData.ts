@@ -856,13 +856,36 @@ export const experienceTimeline: ExperienceItem[] = [
 
 export const educationList: EducationItem[] = [
   {
-    id: 'edu-placeholder-1',
-    degree: '[Add Academic Degree — Not Yet Listed on LinkedIn]',
-    institution: '[University / College Name]',
-    period: '[Graduation Year]',
-    details:
-      'Education is not currently populated on your LinkedIn profile. Add your verified degree and institution in src/data/portfolioData.ts when ready.',
-    isPlaceholder: true,
+    id: 'edu-mca',
+    degree: 'Master of Computer Applications (MCA)',
+    institution: 'Mohan Babu University',
+    period: '2019 – 2022',
+    details: 'Postgraduate degree in Computer Applications.',
+    isPlaceholder: false,
+  },
+  {
+    id: 'edu-bsc',
+    degree: 'Bachelor of Science (B.Sc.)',
+    institution: 'CNR Arts and Science College, Sri Venkateswara (SV) University, Tirupati',
+    period: '2016 – 2019',
+    details: 'Undergraduate degree in Science.',
+    isPlaceholder: false,
+  },
+  {
+    id: 'edu-intermediate',
+    degree: 'Intermediate',
+    institution: 'Soudam Gov College',
+    period: '2014 – 2016',
+    details: 'Higher secondary education.',
+    isPlaceholder: false,
+  },
+  {
+    id: 'edu-ssc',
+    degree: 'Secondary School Certificate (SSC)',
+    institution: 'ZPHS Kaluru',
+    period: '2009 – 2014',
+    details: 'Secondary school education.',
+    isPlaceholder: false,
   },
 ];
 
