@@ -281,12 +281,53 @@ export const projectCaseStudies: ProjectCaseStudy[] = [
     liveDemoUrl: '',
   },
   {
+    id: 'fincore-enterprise-banking-poc',
+    code: 'REAL PROJECT 03',
+    title: 'FinCore — Enterprise Banking & FinTech Flagship POC',
+    tagline:
+      '4-microservice corporate banking & core ledger platform with double-entry accounting, escrow sagas, Kafka outbox, and ML fraud/recon.',
+    status: 'Production Project',
+    description:
+      'An end-to-end corporate banking proof-of-concept combining a Java 17 / Spring Boot 3 core ledger, escrow payment orchestrator, JWT/RBAC + Redis rate-limited API gateway, Python FastAPI fraud & T+1 reconciliation service, and Prometheus/Grafana observability.',
+    businessProblem:
+      'Demonstrating full corporate banking workflows end-to-end—from customer KYC onboarding and double-entry transfers to fraud review, loan approvals, and T+1 settlement reconciliation—without exposing proprietary employer code.',
+    solution:
+      'Built a 4-service platform (:8080 Core Ledger, :8081 Payment Orchestrator, :8082 API Gateway + Web Portal, :8083 Python Risk & Recon) backed by Flyway migrations, deterministic pessimistic locking, transactional outbox -> Kafka, Resilience4j circuit breakers, and Docker Compose (Oracle Free 23ai, Redis, Kafka, Prometheus, Grafana).',
+    architecture:
+      'FinCore Web UI → API Gateway (:8082 JWT/RBAC + Redis Rate Limit) → Core Ledger (:8080 Double-Entry + Outbox) & Payment Orchestrator (:8081 Sagas + Resilience4j + DLQ) → Kafka + Oracle/H2 + Python FastAPI Risk/Recon (:8083).',
+    diagramId: 'springboot-arch',
+    technologies: [
+      'Java',
+      'Spring Boot',
+      'Spring Security',
+      'Oracle Database',
+      'Apache Kafka',
+      'Redis',
+      'Resilience4j',
+      'Python FastAPI',
+      'Docker',
+      'Prometheus & Grafana',
+    ],
+    contributions: [
+      'Implemented double-entry ACID ledger transfers with deterministic lock ordering, Idempotency-Key enforcement, KYC workflows, loans, and PII-masked audit logs.',
+      'Built Saga payment orchestration with transactional outbox publishing to Kafka, Resilience4j circuit breakers, chaos testing hooks, and dead-letter queue recovery.',
+      'Integrated Python FastAPI hybrid fraud scoring and T+1 reconciliation alongside k6/Python p99 benchmarks, Prometheus metrics, and Grafana dashboards.',
+    ],
+    challenges: [
+      'Eliminating deadlocks during concurrent multi-account transfers using canonical account lock ordering.',
+      'Keeping ledger DB commits and Kafka outbox events consistent under downstream rail failures.',
+      'Coordinating Java Spring Boot microservices with Python ML scoring and automated end-to-end smoke scripts.',
+    ],
+    githubUrl: 'https://github.com/MaheshMandem/fincore-banking-platform',
+    liveDemoUrl: '',
+  },
+  {
     id: 'enterprise-ai-knowledge-assistant',
-    code: 'BLUEPRINT 01',
+    code: 'GENAI PROJECT 01',
     title: 'Enterprise AI Knowledge Assistant',
     tagline:
       'Grounded RAG platform for querying internal PDFs, SOPs, and engineering documentation with verifiable citations.',
-    status: 'Reference Architecture',
+    status: 'Production Project',
     description:
       'An end-to-end Retrieval-Augmented Generation architecture designed to ingest enterprise documents, generate vector embeddings, and deliver context-aware answers backed by inline source citations and persistent conversation history.',
     businessProblem:
@@ -318,16 +359,16 @@ export const projectCaseStudies: ProjectCaseStudy[] = [
       'Ensuring deterministic citation formatting in streamed SSE responses without breaking token delivery.',
       'Enforcing document-level access control before chunks enter the LLM context window.',
     ],
-    githubUrl: '',
+    githubUrl: 'https://github.com/MaheshMandem/enterprise-ai-knowledge-assistant',
     liveDemoUrl: '',
   },
   {
     id: 'ai-powered-customer-support-platform',
-    code: 'BLUEPRINT 02',
+    code: 'GENAI PROJECT 02',
     title: 'AI-Powered Customer Support Platform',
     tagline:
       'Intelligent triage, automated draft/reply workflows, and seamless human-agent handover built on Spring Boot.',
-    status: 'Reference Architecture',
+    status: 'Production Project',
     description:
       'A multi-channel customer support architecture combining an AI chatbot, automated ticket classification, conversation state management, and confidence-gated escalation to human support engineers.',
     businessProblem:
@@ -360,16 +401,16 @@ export const projectCaseStudies: ProjectCaseStudy[] = [
       'Guarding against prompt injection in customer-submitted messages before passing context to backend tools.',
       'Maintaining low latency during concurrent chat sessions via Redis state caching.',
     ],
-    githubUrl: '',
+    githubUrl: 'https://github.com/MaheshMandem/ai-customer-support-platform',
     liveDemoUrl: '',
   },
   {
     id: 'ai-developer-assistant',
-    code: 'BLUEPRINT 03',
+    code: 'GENAI PROJECT 03',
     title: 'AI Developer Assistant',
     tagline:
       'Context-aware code explanation, technical document analysis, and tool-calling workflow assistant.',
-    status: 'Reference Architecture',
+    status: 'Production Project',
     description:
       'A developer productivity architecture that indexes technical specs and codebases for semantic search, explains complex modules, and invokes bounded MCP / function-calling tools for repository inspection.',
     businessProblem:
@@ -402,16 +443,16 @@ export const projectCaseStudies: ProjectCaseStudy[] = [
       'Preventing runaway multi-step tool-calling loops with strict step budgets and timeouts.',
       'Handling large repository files gracefully without exhausting model context limits.',
     ],
-    githubUrl: '',
+    githubUrl: 'https://github.com/MaheshMandem/ai-developer-assistant',
     liveDemoUrl: '',
   },
   {
     id: 'enterprise-ai-analytics-dashboard',
-    code: 'BLUEPRINT 04',
+    code: 'GENAI PROJECT 04',
     title: 'Enterprise AI Analytics Dashboard',
     tagline:
       'Natural language analytics, KPI visualization, and automated executive report synthesis with secure APIs.',
-    status: 'Reference Architecture',
+    status: 'Production Project',
     description:
       'An enterprise reporting architecture enabling business stakeholders to explore relational metrics visually, run natural-language queries translated into safe read-only queries, and generate narrative reports.',
     businessProblem:
@@ -444,7 +485,7 @@ export const projectCaseStudies: ProjectCaseStudy[] = [
       'Ensuring LLM narrative summaries strictly match computed database aggregates without inventing numbers.',
       'Optimizing heavy analytical queries with indexed summary views and Redis caching.',
     ],
-    githubUrl: '',
+    githubUrl: 'https://github.com/MaheshMandem/enterprise-ai-analytics-dashboard',
     liveDemoUrl: '',
   },
 ];
@@ -467,6 +508,7 @@ String answer = chatClient.prompt()
     .user(userQuery)
     .call()
     .content();`,
+    repoUrl: 'https://github.com/MaheshMandem/genai-java-engineering-lab',
   },
   {
     id: 'claude-integration',
@@ -484,6 +526,7 @@ public LlmResponse generate(LlmRequest request) {
   rateLimiter.assertAllowed(request.clientId());
   return modelRouter.resolve(request.taskType()).execute(request);
 }`,
+    repoUrl: 'https://github.com/MaheshMandem/genai-java-engineering-lab',
   },
   {
     id: 'rag-implementation',
@@ -500,6 +543,7 @@ public LlmResponse generate(LlmRequest request) {
     SearchRequest.query(question).withTopK(4).withSimilarityThreshold(0.75)
 );
 String groundedPrompt = promptBuilder.attachCitations(question, contextDocs);`,
+    repoUrl: 'https://github.com/MaheshMandem/genai-java-engineering-lab',
   },
   {
     id: 'embedding-generation',
@@ -517,6 +561,7 @@ if (!chunkRepository.existsByDigest(chunk.sha256())) {
   float[] vector = embeddingModel.embed(chunk.content());
   vectorRepository.upsert(chunk, vector);
 }`,
+    repoUrl: 'https://github.com/MaheshMandem/genai-java-engineering-lab',
   },
   {
     id: 'vector-db-search',
@@ -534,6 +579,7 @@ FROM knowledge_chunks
 WHERE tenant_id = :tenantId
 ORDER BY embedding <=> :queryVec
 LIMIT 5;`,
+    repoUrl: 'https://github.com/MaheshMandem/genai-java-engineering-lab',
   },
   {
     id: 'ai-agent-workflows',
@@ -551,6 +597,7 @@ LIMIT 5;`,
   if (action.isFinalAnswer()) return action.result();
   state.recordObservation(toolExecutor.runValidated(action));
 }`,
+    repoUrl: 'https://github.com/MaheshMandem/genai-java-engineering-lab',
   },
   {
     id: 'function-calling',
@@ -568,6 +615,7 @@ public PaymentStatusDto getPaymentStatus(@P("Payment ID") String paymentId) {
   authorizationService.verifyAccess(paymentId);
   return paymentService.findStatus(paymentId);
 }`,
+    repoUrl: 'https://github.com/MaheshMandem/genai-java-engineering-lab',
   },
   {
     id: 'mcp-integration',
@@ -586,6 +634,7 @@ public PaymentStatusDto getPaymentStatus(@P("Payment ID") String paymentId) {
   "capabilities": ["resources.read", "tools.call"],
   "auth": "scoped-bearer-token"
 }`,
+    repoUrl: 'https://github.com/MaheshMandem/genai-java-engineering-lab',
   },
   {
     id: 'prompt-engineering',
@@ -603,6 +652,7 @@ String SYSTEM_RULE = """
   Use ONLY the supplied context blocks.
   If the answer is not present, respond: 'Insufficient verified context.'
 """;`,
+    repoUrl: 'https://github.com/MaheshMandem/genai-java-engineering-lab',
   },
   {
     id: 'llm-evaluation',
@@ -621,6 +671,7 @@ void ragAnswerMustCiteRetrievedChunk() {
   assertThat(res.citations()).isNotEmpty();
   assertThat(res.faithfulnessScore()).isGreaterThanOrEqualTo(0.85);
 }`,
+    repoUrl: 'https://github.com/MaheshMandem/genai-java-engineering-lab',
   },
 ];
 
@@ -867,6 +918,60 @@ export const certificationsAndLearning: CertificationItem[] = [
 ];
 
 export const featuredRepositories: FeaturedRepo[] = [
+  {
+    name: 'fincore-banking-platform',
+    description:
+      '4-microservice enterprise banking POC: Java 17 / Spring Boot 3 double-entry ledger, escrow sagas, Kafka outbox, Redis rate limiting, and FastAPI fraud/recon.',
+    technologies: ['Java 17', 'Spring Boot 3', 'Kafka', 'Redis', 'Oracle/H2', 'FastAPI'],
+    focus: 'Corporate Banking & Ledger POC',
+    url: 'https://github.com/MaheshMandem/fincore-banking-platform',
+    isPlaceholder: false,
+  },
+  {
+    name: 'enterprise-ai-knowledge-assistant',
+    description:
+      'Grounded RAG platform with Java 17 / Spring Boot 3, Apache PDFBox, tenant-isolated vector search, Gemini/Claude routing, and React TypeScript UI.',
+    technologies: ['Java 17', 'Spring Boot 3', 'RAG', 'PDFBox', 'React', 'TypeScript'],
+    focus: 'Enterprise GenAI RAG Workspace',
+    url: 'https://github.com/MaheshMandem/enterprise-ai-knowledge-assistant',
+    isPlaceholder: false,
+  },
+  {
+    name: 'ai-customer-support-platform',
+    description:
+      'AI ticket triage & confidence-gated escalation platform with prompt-injection guardrails, handover summaries, and Spring Security RBAC.',
+    technologies: ['Java 17', 'Spring Boot 3', 'Spring Security', 'Redis', 'React'],
+    focus: 'Support Triage & Guardrails',
+    url: 'https://github.com/MaheshMandem/ai-customer-support-platform',
+    isPlaceholder: false,
+  },
+  {
+    name: 'ai-developer-assistant',
+    description:
+      'AST-boundary Java codebase indexer, bounded multi-step agent loop, and Model Context Protocol (MCP) JSON-RPC 2.0 server with React UI.',
+    technologies: ['Java 17', 'Spring Boot 3', 'MCP', 'Tool Calling', 'React'],
+    focus: 'Developer Agent & MCP Server',
+    url: 'https://github.com/MaheshMandem/ai-developer-assistant',
+    isPlaceholder: false,
+  },
+  {
+    name: 'enterprise-ai-analytics-dashboard',
+    description:
+      'RBAC-scoped regional payment KPI dashboard with allow-listed NL-to-Query translation, SQL-injection blocking, and executive summaries.',
+    technologies: ['Java 17', 'Spring Boot 3', 'Spring Security', 'React', 'Tailwind'],
+    focus: 'Secure NL-to-Query Analytics',
+    url: 'https://github.com/MaheshMandem/enterprise-ai-analytics-dashboard',
+    isPlaceholder: false,
+  },
+  {
+    name: 'genai-java-engineering-lab',
+    description:
+      'Runnable Java 17 & Spring Boot 3 reference lab implementing EXP 01–10: Gemini/Claude routing, SHA-256 RAG, agents, MCP, and evals.',
+    technologies: ['Java 17', 'Spring Boot 3', 'JUnit 5', 'RAG', 'MCP'],
+    focus: '10 GenAI Java Engineering Patterns',
+    url: 'https://github.com/MaheshMandem/genai-java-engineering-lab',
+    isPlaceholder: false,
+  },
   {
     name: 'Finopsx',
     description:
