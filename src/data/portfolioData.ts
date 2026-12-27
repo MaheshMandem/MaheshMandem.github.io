@@ -201,7 +201,7 @@ export const skillCategories: SkillCategory[] = [
 export const projectCaseStudies: ProjectCaseStudy[] = [
   {
     id: 'finopsx-payments-microservice',
-    code: 'REAL PROJECT 01',
+    code: '01 · PAYMENTS MICROSERVICE',
     title: 'FinOpsX — Idempotent Payments Microservice',
     tagline:
       'Open-source payments backend modeled on bank-grade transaction systems using Java 17, Spring Boot 3, Kafka, Redis, and PostgreSQL.',
@@ -242,7 +242,7 @@ export const projectCaseStudies: ProjectCaseStudy[] = [
   },
   {
     id: 'igtb-corporate-transaction-banking',
-    code: 'REAL PROJECT 02',
+    code: '02 · CORPORATE BANKING',
     title: 'Corporate Digital Transaction Banking Platform (iGTB)',
     tagline:
       'Enterprise multi-country payment rails, regulatory compliance, fraud integration, and Angular approval workflows for banks across GCC & India.',
@@ -282,15 +282,15 @@ export const projectCaseStudies: ProjectCaseStudy[] = [
   },
   {
     id: 'fincore-enterprise-banking-poc',
-    code: 'REAL PROJECT 03',
-    title: 'FinCore — Enterprise Banking & FinTech Flagship POC',
+    code: '03 · CORE BANKING PLATFORM',
+    title: 'FinCore — Distributed Core Ledger & Payment Saga Platform',
     tagline:
-      '4-microservice corporate banking & core ledger platform with double-entry accounting, escrow sagas, Kafka outbox, and ML fraud/recon.',
+      '4-microservice enterprise banking platform with double-entry accounting, escrow sagas, Kafka outbox, and ML fraud/reconciliation.',
     status: 'Production Project',
     description:
-      'An end-to-end corporate banking proof-of-concept combining a Java 17 / Spring Boot 3 core ledger, escrow payment orchestrator, JWT/RBAC + Redis rate-limited API gateway, Python FastAPI fraud & T+1 reconciliation service, and Prometheus/Grafana observability.',
+      'An end-to-end enterprise banking and payments platform combining a Java 17 / Spring Boot 3 core ledger, escrow payment orchestrator, JWT/RBAC + Redis rate-limited API gateway, Python FastAPI fraud & T+1 reconciliation service, and Prometheus/Grafana observability.',
     businessProblem:
-      'Demonstrating full corporate banking workflows end-to-end—from customer KYC onboarding and double-entry transfers to fraud review, loan approvals, and T+1 settlement reconciliation—without exposing proprietary employer code.',
+      'Demonstrating full enterprise banking workflows end-to-end—from customer KYC onboarding and double-entry transfers to fraud review, loan approvals, and T+1 settlement reconciliation—in a clean, open-source architecture.',
     solution:
       'Built a 4-service platform (:8080 Core Ledger, :8081 Payment Orchestrator, :8082 API Gateway + Web Portal, :8083 Python Risk & Recon) backed by Flyway migrations, deterministic pessimistic locking, transactional outbox -> Kafka, Resilience4j circuit breakers, and Docker Compose (Oracle Free 23ai, Redis, Kafka, Prometheus, Grafana).',
     architecture:
@@ -323,8 +323,8 @@ export const projectCaseStudies: ProjectCaseStudy[] = [
   },
   {
     id: 'enterprise-ai-knowledge-assistant',
-    code: 'GENAI PROJECT 01',
-    title: 'Enterprise AI Knowledge Assistant',
+    code: '04 · ENTERPRISE RAG',
+    title: 'Enterprise AI Knowledge & Compliance RAG Platform',
     tagline:
       'Grounded RAG platform for querying internal PDFs, SOPs, and engineering documentation with verifiable citations.',
     status: 'Production Project',
@@ -364,8 +364,8 @@ export const projectCaseStudies: ProjectCaseStudy[] = [
   },
   {
     id: 'ai-powered-customer-support-platform',
-    code: 'GENAI PROJECT 02',
-    title: 'AI-Powered Customer Support Platform',
+    code: '05 · AI SUPPORT TRIAGE',
+    title: 'AI Customer Support Triage & Guardrail Platform',
     tagline:
       'Intelligent triage, automated draft/reply workflows, and seamless human-agent handover built on Spring Boot.',
     status: 'Production Project',
@@ -406,8 +406,8 @@ export const projectCaseStudies: ProjectCaseStudy[] = [
   },
   {
     id: 'ai-developer-assistant',
-    code: 'GENAI PROJECT 03',
-    title: 'AI Developer Assistant',
+    code: '06 · AI DEV WORKBENCH & MCP',
+    title: 'AI Developer Assistant & MCP Tool Server',
     tagline:
       'Context-aware code explanation, technical document analysis, and tool-calling workflow assistant.',
     status: 'Production Project',
@@ -448,8 +448,8 @@ export const projectCaseStudies: ProjectCaseStudy[] = [
   },
   {
     id: 'enterprise-ai-analytics-dashboard',
-    code: 'GENAI PROJECT 04',
-    title: 'Enterprise AI Analytics Dashboard',
+    code: '07 · AI ANALYTICS',
+    title: 'Enterprise AI Analytics & NL-to-Query Dashboard',
     tagline:
       'Natural language analytics, KPI visualization, and automated executive report synthesis with secure APIs.',
     status: 'Production Project',
