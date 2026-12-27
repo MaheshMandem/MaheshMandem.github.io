@@ -318,7 +318,7 @@ export const projectCaseStudies: ProjectCaseStudy[] = [
       'Keeping ledger DB commits and Kafka outbox events consistent under downstream rail failures.',
       'Coordinating Java Spring Boot microservices with Python ML scoring and automated end-to-end smoke scripts.',
     ],
-    githubUrl: 'https://github.com/MaheshMandem/fincore-banking-platform',
+    githubUrl: 'https://github.com/MaheshMandem/FinCore-Platform',
     liveDemoUrl: '',
   },
   {
@@ -359,7 +359,7 @@ export const projectCaseStudies: ProjectCaseStudy[] = [
       'Ensuring deterministic citation formatting in streamed SSE responses without breaking token delivery.',
       'Enforcing document-level access control before chunks enter the LLM context window.',
     ],
-    githubUrl: 'https://github.com/MaheshMandem/enterprise-ai-knowledge-assistant',
+    githubUrl: 'https://github.com/MaheshMandem/ComplianceRAG-Java',
     liveDemoUrl: '',
   },
   {
@@ -401,7 +401,7 @@ export const projectCaseStudies: ProjectCaseStudy[] = [
       'Guarding against prompt injection in customer-submitted messages before passing context to backend tools.',
       'Maintaining low latency during concurrent chat sessions via Redis state caching.',
     ],
-    githubUrl: 'https://github.com/MaheshMandem/ai-customer-support-platform',
+    githubUrl: 'https://github.com/MaheshMandem/SupportTriage-AI-Java',
     liveDemoUrl: '',
   },
   {
@@ -443,7 +443,7 @@ export const projectCaseStudies: ProjectCaseStudy[] = [
       'Preventing runaway multi-step tool-calling loops with strict step budgets and timeouts.',
       'Handling large repository files gracefully without exhausting model context limits.',
     ],
-    githubUrl: 'https://github.com/MaheshMandem/ai-developer-assistant',
+    githubUrl: 'https://github.com/MaheshMandem/DevCopilot-MCP-Java',
     liveDemoUrl: '',
   },
   {
@@ -485,7 +485,7 @@ export const projectCaseStudies: ProjectCaseStudy[] = [
       'Ensuring LLM narrative summaries strictly match computed database aggregates without inventing numbers.',
       'Optimizing heavy analytical queries with indexed summary views and Redis caching.',
     ],
-    githubUrl: 'https://github.com/MaheshMandem/enterprise-ai-analytics-dashboard',
+    githubUrl: 'https://github.com/MaheshMandem/TreasuryAnalytics-AI',
     liveDemoUrl: '',
   },
 ];
@@ -508,7 +508,7 @@ String answer = chatClient.prompt()
     .user(userQuery)
     .call()
     .content();`,
-    repoUrl: 'https://github.com/MaheshMandem/genai-java-engineering-lab',
+    repoUrl: 'https://github.com/MaheshMandem/GenAI-Spring-Lab',
   },
   {
     id: 'claude-integration',
@@ -526,7 +526,7 @@ public LlmResponse generate(LlmRequest request) {
   rateLimiter.assertAllowed(request.clientId());
   return modelRouter.resolve(request.taskType()).execute(request);
 }`,
-    repoUrl: 'https://github.com/MaheshMandem/genai-java-engineering-lab',
+    repoUrl: 'https://github.com/MaheshMandem/GenAI-Spring-Lab',
   },
   {
     id: 'rag-implementation',
@@ -543,7 +543,7 @@ public LlmResponse generate(LlmRequest request) {
     SearchRequest.query(question).withTopK(4).withSimilarityThreshold(0.75)
 );
 String groundedPrompt = promptBuilder.attachCitations(question, contextDocs);`,
-    repoUrl: 'https://github.com/MaheshMandem/genai-java-engineering-lab',
+    repoUrl: 'https://github.com/MaheshMandem/GenAI-Spring-Lab',
   },
   {
     id: 'embedding-generation',
@@ -561,7 +561,7 @@ if (!chunkRepository.existsByDigest(chunk.sha256())) {
   float[] vector = embeddingModel.embed(chunk.content());
   vectorRepository.upsert(chunk, vector);
 }`,
-    repoUrl: 'https://github.com/MaheshMandem/genai-java-engineering-lab',
+    repoUrl: 'https://github.com/MaheshMandem/GenAI-Spring-Lab',
   },
   {
     id: 'vector-db-search',
@@ -579,7 +579,7 @@ FROM knowledge_chunks
 WHERE tenant_id = :tenantId
 ORDER BY embedding <=> :queryVec
 LIMIT 5;`,
-    repoUrl: 'https://github.com/MaheshMandem/genai-java-engineering-lab',
+    repoUrl: 'https://github.com/MaheshMandem/GenAI-Spring-Lab',
   },
   {
     id: 'ai-agent-workflows',
@@ -597,7 +597,7 @@ LIMIT 5;`,
   if (action.isFinalAnswer()) return action.result();
   state.recordObservation(toolExecutor.runValidated(action));
 }`,
-    repoUrl: 'https://github.com/MaheshMandem/genai-java-engineering-lab',
+    repoUrl: 'https://github.com/MaheshMandem/GenAI-Spring-Lab',
   },
   {
     id: 'function-calling',
@@ -615,7 +615,7 @@ public PaymentStatusDto getPaymentStatus(@P("Payment ID") String paymentId) {
   authorizationService.verifyAccess(paymentId);
   return paymentService.findStatus(paymentId);
 }`,
-    repoUrl: 'https://github.com/MaheshMandem/genai-java-engineering-lab',
+    repoUrl: 'https://github.com/MaheshMandem/GenAI-Spring-Lab',
   },
   {
     id: 'mcp-integration',
@@ -634,7 +634,7 @@ public PaymentStatusDto getPaymentStatus(@P("Payment ID") String paymentId) {
   "capabilities": ["resources.read", "tools.call"],
   "auth": "scoped-bearer-token"
 }`,
-    repoUrl: 'https://github.com/MaheshMandem/genai-java-engineering-lab',
+    repoUrl: 'https://github.com/MaheshMandem/GenAI-Spring-Lab',
   },
   {
     id: 'prompt-engineering',
@@ -652,7 +652,7 @@ String SYSTEM_RULE = """
   Use ONLY the supplied context blocks.
   If the answer is not present, respond: 'Insufficient verified context.'
 """;`,
-    repoUrl: 'https://github.com/MaheshMandem/genai-java-engineering-lab',
+    repoUrl: 'https://github.com/MaheshMandem/GenAI-Spring-Lab',
   },
   {
     id: 'llm-evaluation',
@@ -671,7 +671,7 @@ void ragAnswerMustCiteRetrievedChunk() {
   assertThat(res.citations()).isNotEmpty();
   assertThat(res.faithfulnessScore()).isGreaterThanOrEqualTo(0.85);
 }`,
-    repoUrl: 'https://github.com/MaheshMandem/genai-java-engineering-lab',
+    repoUrl: 'https://github.com/MaheshMandem/GenAI-Spring-Lab',
   },
 ];
 
@@ -942,57 +942,57 @@ export const certificationsAndLearning: CertificationItem[] = [
 
 export const featuredRepositories: FeaturedRepo[] = [
   {
-    name: 'fincore-banking-platform',
+    name: 'FinCore-Platform',
     description:
-      '4-microservice enterprise banking POC: Java 17 / Spring Boot 3 double-entry ledger, escrow sagas, Kafka outbox, Redis rate limiting, and FastAPI fraud/recon.',
+      '4-microservice enterprise banking platform: Java 17 / Spring Boot 3 double-entry ledger, escrow sagas, Kafka outbox, Redis rate limiting, and FastAPI fraud/recon.',
     technologies: ['Java 17', 'Spring Boot 3', 'Kafka', 'Redis', 'Oracle/H2', 'FastAPI'],
-    focus: 'Corporate Banking & Ledger POC',
-    url: 'https://github.com/MaheshMandem/fincore-banking-platform',
+    focus: 'Core Banking & Ledger Platform',
+    url: 'https://github.com/MaheshMandem/FinCore-Platform',
     isPlaceholder: false,
   },
   {
-    name: 'enterprise-ai-knowledge-assistant',
+    name: 'ComplianceRAG-Java',
     description:
       'Grounded RAG platform with Java 17 / Spring Boot 3, Apache PDFBox, tenant-isolated vector search, Gemini/Claude routing, and React TypeScript UI.',
     technologies: ['Java 17', 'Spring Boot 3', 'RAG', 'PDFBox', 'React', 'TypeScript'],
-    focus: 'Enterprise GenAI RAG Workspace',
-    url: 'https://github.com/MaheshMandem/enterprise-ai-knowledge-assistant',
+    focus: 'Enterprise Compliance RAG',
+    url: 'https://github.com/MaheshMandem/ComplianceRAG-Java',
     isPlaceholder: false,
   },
   {
-    name: 'ai-customer-support-platform',
+    name: 'SupportTriage-AI-Java',
     description:
       'AI ticket triage & confidence-gated escalation platform with prompt-injection guardrails, handover summaries, and Spring Security RBAC.',
     technologies: ['Java 17', 'Spring Boot 3', 'Spring Security', 'Redis', 'React'],
-    focus: 'Support Triage & Guardrails',
-    url: 'https://github.com/MaheshMandem/ai-customer-support-platform',
+    focus: 'AI Support Triage & Guardrails',
+    url: 'https://github.com/MaheshMandem/SupportTriage-AI-Java',
     isPlaceholder: false,
   },
   {
-    name: 'ai-developer-assistant',
+    name: 'DevCopilot-MCP-Java',
     description:
       'AST-boundary Java codebase indexer, bounded multi-step agent loop, and Model Context Protocol (MCP) JSON-RPC 2.0 server with React UI.',
     technologies: ['Java 17', 'Spring Boot 3', 'MCP', 'Tool Calling', 'React'],
     focus: 'Developer Agent & MCP Server',
-    url: 'https://github.com/MaheshMandem/ai-developer-assistant',
+    url: 'https://github.com/MaheshMandem/DevCopilot-MCP-Java',
     isPlaceholder: false,
   },
   {
-    name: 'enterprise-ai-analytics-dashboard',
+    name: 'TreasuryAnalytics-AI',
     description:
       'RBAC-scoped regional payment KPI dashboard with allow-listed NL-to-Query translation, SQL-injection blocking, and executive summaries.',
     technologies: ['Java 17', 'Spring Boot 3', 'Spring Security', 'React', 'Tailwind'],
     focus: 'Secure NL-to-Query Analytics',
-    url: 'https://github.com/MaheshMandem/enterprise-ai-analytics-dashboard',
+    url: 'https://github.com/MaheshMandem/TreasuryAnalytics-AI',
     isPlaceholder: false,
   },
   {
-    name: 'genai-java-engineering-lab',
+    name: 'GenAI-Spring-Lab',
     description:
       'Runnable Java 17 & Spring Boot 3 reference lab implementing EXP 01–10: Gemini/Claude routing, SHA-256 RAG, agents, MCP, and evals.',
     technologies: ['Java 17', 'Spring Boot 3', 'JUnit 5', 'RAG', 'MCP'],
     focus: '10 GenAI Java Engineering Patterns',
-    url: 'https://github.com/MaheshMandem/genai-java-engineering-lab',
+    url: 'https://github.com/MaheshMandem/GenAI-Spring-Lab',
     isPlaceholder: false,
   },
   {
